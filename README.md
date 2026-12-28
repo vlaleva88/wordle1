@@ -62,3 +62,4 @@
    ```bash
    git clone [https://github.com/vlaleva88/Wordle.git](https://github.com/vlaleva88/Wordle.git)
    cd Wordle
+   ```
